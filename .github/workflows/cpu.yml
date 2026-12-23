@@ -1,0 +1,23 @@
+name: CPU checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements.txt ruff==0.13.3
+      - run: ruff check . && ruff format --check .
+      - run: bash -n deploy/atlas.sh && bash deploy/atlas.sh plan
+      - run: python -m unittest discover -s tests -v
+        env:
+          HF_HUB_OFFLINE: "1"
