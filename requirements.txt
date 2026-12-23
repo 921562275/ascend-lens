@@ -1,0 +1,8 @@
+# CPU reference only. The Atlas image supplies its own matched stack.
+torch==2.2.2
+numpy==1.26.2
+transformers==4.56.1
+tokenizers==0.22.0
+safetensors==0.6.2
+huggingface-hub==0.35.0
+jinja2==3.1.6
