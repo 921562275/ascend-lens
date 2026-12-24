@@ -1,0 +1,167 @@
+{
+  "started_at": "2026-12-24T08:02:26.964+00:00",
+  "ended_at": "2026-12-24T08:06:58.970+00:00",
+  "scope": "verify_and_serve",
+  "passed": true,
+  "elapsed_s": 272.006,
+  "environment": {
+    "os": "Linux",
+    "arch": "aarch64",
+    "python": "3.12.16",
+    "device": "Ascend910B2"
+  },
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "transformers": "5.14.1",
+    "safetensors": "0.8.0",
+    "vllm": "0.30.0+empty",
+    "vllm-ascend": "0.30.0",
+    "cann": "9.2.1",
+    "cann_version_source": "installation directory",
+    "npu-smi": "25.2.1"
+  },
+  "preflight": [
+    {
+      "utc": "2026-12-24T08:02:38.876+00:00",
+      "message": "Device Ascend910B2"
+    },
+    {
+      "utc": "2026-12-24T08:02:39.770+00:00",
+      "message": "BF16 RMSNorm passed on npu:0"
+    },
+    {
+      "utc": "2026-12-24T08:02:42.711+00:00",
+      "message": "vLLM backend npu vllm_ascend.platform"
+    }
+  ],
+  "npu_smi": {
+    "before_probe": {
+      "utc": "2026-12-24T08:02:27.386+00:00",
+      "health": "OK",
+      "power_w": 92.0,
+      "temperature_c": 34,
+      "aicore_percent": 0,
+      "hbm_used_mb": 3442,
+      "hbm_total_mb": 65536
+    },
+    "after_chat_before_benchmark": {
+      "utc": "2026-12-24T08:06:20.622+00:00",
+      "health": "OK",
+      "power_w": 100.5,
+      "temperature_c": 34,
+      "aicore_percent": 0,
+      "hbm_used_mb": 34895,
+      "hbm_total_mb": 65536
+    }
+  },
+  "snapshot": {
+    "model": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "weights_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "verified_files": 7
+  },
+  "job": {
+    "minutes": 35,
+    "profile": false,
+    "snapshot_source": "ms",
+    "inference_offline": true
+  },
+  "server": {
+    "entrypoint": "vllm.entrypoints.cli.main serve",
+    "bind_scope": "loopback",
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "max_model_len": 4096,
+    "max_num_seqs": 8,
+    "enforce_eager": true,
+    "gpu_memory_utilization": 0.5,
+    "generation_config": "vllm",
+    "npu_kv_cache_tokens": 273664,
+    "ready_utc": "2026-12-24T08:06:17.893+00:00",
+    "ready_elapsed_s": 85.036,
+    "stopped_by_runner": true
+  },
+  "chat": {
+    "utc": "2026-12-24T08:06:20.199+00:00",
+    "prompt": "记录：设备为 Atlas A2，任务编号为 NPU-042，状态为完成。只输出任务编号。",
+    "text": "NPU-042",
+    "exact_match": true,
+    "path": "/v1/chat/completions",
+    "http_status": 200,
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 7,
+      "total_tokens": 46
+    }
+  },
+  "shutdown": {
+    "clean_shutdown_verified": false,
+    "completed_measured_requests": 24,
+    "benchmark_completed_utc": "2026-12-24T08:06:57.618+00:00",
+    "benchmark_exit_code": 0,
+    "sigterm_received_utc": "2026-12-24T08:06:57.619+00:00",
+    "mode": "abort",
+    "timeout_s": 0,
+    "engine_core_force_kill_utc": "2026-12-24T08:06:57.628+00:00",
+    "async_output_handler_error": "EngineDeadError",
+    "error_utc": "2026-12-24T08:06:57.634+00:00",
+    "resource_tracker_warning_utc": "2026-12-24T08:06:58.249+00:00",
+    "possible_leaked_semaphores": 1,
+    "server_exit_code": 0
+  },
+  "processes": [
+    {
+      "stage": "smi_before",
+      "elapsed_s": 0.602,
+      "exit_code": 0
+    },
+    {
+      "stage": "probe",
+      "elapsed_s": 18.808,
+      "exit_code": 0
+    },
+    {
+      "stage": "snapshot",
+      "elapsed_s": 80.828,
+      "exit_code": 0
+    },
+    {
+      "stage": "verify",
+      "elapsed_s": 45.622,
+      "exit_code": 0
+    },
+    {
+      "stage": "smi_serving",
+      "elapsed_s": 0.602,
+      "exit_code": 0
+    },
+    {
+      "stage": "benchmark",
+      "elapsed_s": 36.815,
+      "exit_code": 0
+    },
+    {
+      "stage": "server",
+      "elapsed_s": 126.114,
+      "exit_code": 0
+    }
+  ],
+  "source_commit": "dfd5c8c81920fed37df7f6cf471f28bb07e3d62f",
+  "source_sha256": {
+    "direct_job.py": "6b880133b66b54c3d6bd3afe101874a93c0e2a62194bce662816c74d01c1b10f",
+    "lens/__init__.py": "5d52be31e2bab938a21d5b785e32cf77e8d081a4eb62d0e5dcbe2c48a257afc9",
+    "lens/chat.py": "8b58705143c77013346380b192f8f0af1d0b3edd27e434bc3823c2424cd7f592",
+    "lens/fetch.py": "ec2e46609e636612e8ca0daf5166972d17b4c11a5b01530e5f747f71dc7d3f16",
+    "lens/ops.py": "035108e16d976c94322bb72aaa6058dc5fa8c9bf93f9ed85fa520c61e2900149",
+    "lens/qwen.py": "b32742cfddcc84e6eb5fc3ccd09e1e9458f7f48dc9811e4009124466595cea99",
+    "lens/report.py": "f38fe9b8a0ea6db92ab8761b6b87b6e979a83ed00e4ac5751093c8c1d07a1547",
+    "lens/serve.py": "29d0210ce10df4bb0d18d30496e7f3843a3721880eab61aa7a4a24ffb9cb3631",
+    "lens/verify.py": "eadcd62ea421dd83291b5fc9c458fb5268324b04390ff3a13211170819acf47c"
+  },
+  "results_sha256": {
+    "npu.json": "f6b7a51a6a23325e9bb6542432e03625820fb0ae853ffc3d7a817ddf59393570",
+    "serve.json": "d78637bdede2dd7e62e73ffa735d70a6cfd290920c70d702a277f86f143b8357"
+  },
+  "private_archive_sha256": "31b834c2202f54b7737c4ae4cc0b8481e3966dea3d630b24a71a10c0d51b3cbd"
+}

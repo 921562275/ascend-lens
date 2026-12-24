@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="476" viewBox="0 0 1160 476" role="img">
+<title>Ascend Lens · Qwen3-0.6B · 推理验收通过</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0b1d32"/><stop offset="1" stop-color="#102b45"/></linearGradient>
+<linearGradient id="rate"><stop stop-color="#29bdba"/><stop offset="1" stop-color="#75f5c6"/></linearGradient>
+</defs>
+<rect width="1160" height="476" rx="23" fill="url(#bg)"/>
+<path d="M40 96H1120M40 262H1120M388 122V236M758 122V236" stroke="#33516d"/>
+<path d="M40 68L62 29L84 68H73L62 48L51 68Z" fill="#65f0c9"/>
+<path d="M67 29H78L100 68H89Z" fill="#91b9ff"/>
+<rect x="886" y="28" width="234" height="44" rx="22" fill="#0e2134" stroke="#65f0c9" stroke-opacity=".55"/>
+<g font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="115" y="65" font-size="38" fill="#f5faff" text-anchor="start" font-weight="700">Ascend Lens</text>
+<text x="395" y="61" font-size="22" fill="#b1c8df" text-anchor="start" font-weight="500">Qwen3-0.6B    ·    Ascend910B2    ·    BF16</text>
+<text x="1003" y="57" font-size="20" fill="#65f0c9" text-anchor="middle" font-weight="650">推理验收通过</text>
+<text x="41" y="139" font-size="21" fill="#f5faff" text-anchor="start" font-weight="600">NPU 首词一致 · Top-1</text>
+<text x="41" y="198" font-size="50" fill="#65f0c9" text-anchor="start" font-weight="700">10 / 10</text>
+<text x="41" y="232" font-size="18" fill="#b1c8df" text-anchor="start" font-weight="500">对照 FP32  ·  最低余弦 0.99910</text>
+<text x="421" y="139" font-size="21" fill="#f5faff" text-anchor="start" font-weight="600">CANN 算子误差达标</text>
+<text x="421" y="198" font-size="50" fill="#65f0c9" text-anchor="start" font-weight="700">6 / 6</text>
+<text x="421" y="232" font-size="18" fill="#b1c8df" text-anchor="start" font-weight="500">耗时比 1.08–2.10×  ·  原生 / 融合</text>
+<text x="791" y="139" font-size="21" fill="#f5faff" text-anchor="start" font-weight="600">vLLM-Ascend · 并发 4</text>
+<text x="791" y="198" font-size="50" fill="#65f0c9" text-anchor="start" font-weight="700">58.26</text>
+<text x="791" y="232" font-size="18" fill="#b1c8df" text-anchor="start" font-weight="500">输出 tok/s   ·   请求达标 12/12</text>
+<text x="42" y="306" font-size="23" fill="#f5faff" text-anchor="start" font-weight="650">流式推理</text>
+<text x="164" y="305" font-size="19" fill="#b1c8df" text-anchor="start" font-weight="500">输出吞吐量  ·  tok/s</text>
+<text x="905" y="305" font-size="19" fill="#b1c8df" text-anchor="end" font-weight="500">首词 P95</text>
+<text x="1117" y="305" font-size="19" fill="#b1c8df" text-anchor="end" font-weight="500">每词 P95</text>
+<rect x="164" y="334" width="445" height="18" rx="5" fill="#28465e"/>
+<rect x="164" y="334" width="125.87" height="18" rx="5" fill="#91b9ff"/>
+<text x="42" y="350" font-size="21" fill="#f5faff" text-anchor="start" font-weight="600">并发 1</text>
+<text x="730" y="350" font-size="22" fill="#f5faff" text-anchor="end" font-weight="650">16.48</text>
+<text x="905" y="350" font-size="21" fill="#f5faff" text-anchor="end" font-weight="500">131.01 ms</text>
+<text x="1117" y="350" font-size="21" fill="#f5faff" text-anchor="end" font-weight="500">58.64 ms</text>
+<rect x="164" y="383" width="445" height="18" rx="5" fill="#28465e"/>
+<rect x="164" y="383" width="445.00" height="18" rx="5" fill="url(#rate)"/>
+<text x="42" y="399" font-size="21" fill="#f5faff" text-anchor="start" font-weight="600">并发 4</text>
+<text x="730" y="399" font-size="22" fill="#f5faff" text-anchor="end" font-weight="650">58.26</text>
+<text x="905" y="399" font-size="21" fill="#f5faff" text-anchor="end" font-weight="500">211.52 ms</text>
+<text x="1117" y="399" font-size="21" fill="#f5faff" text-anchor="end" font-weight="500">66.33 ms</text>
+<text x="42" y="447" font-size="18" fill="#b1c8df" text-anchor="start" font-weight="500">每档 2 次预热 + 12 个请求   ·   最多 32 个输出词元 / 请求   ·   本机回环测量</text>
+</g></svg>
